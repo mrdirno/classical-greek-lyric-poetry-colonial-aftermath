@@ -1,0 +1,160 @@
+{
+  "book_id": "classical_greek_lyric_poetry_colonial_aftermath",
+  "title": "The Geometry of Exile",
+  "tagline": "In a raw colony on the edge of the world, a poet must forge a new song from the silence of what was lost.",
+  "target_words": 70000,
+  "actual_words": 67913,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Architecture of Memory",
+    "Colonialism as a Cultural Forge",
+    "The Lyric vs. The Ledger",
+    "The Violence and Necessity of New Myths"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Pithekoussai",
+      "words": 2830
+    },
+    {
+      "ch": 2,
+      "title": "The Founder's Tone",
+      "words": 2820
+    },
+    {
+      "ch": 3,
+      "title": "Clay and Syllable",
+      "words": 2830
+    },
+    {
+      "ch": 4,
+      "title": "The Smelter's Chorus",
+      "words": 2830
+    },
+    {
+      "ch": 5,
+      "title": "The Woman at the Well",
+      "words": 2830
+    },
+    {
+      "ch": 6,
+      "title": "Songs for Hungry Gods",
+      "words": 2830
+    },
+    {
+      "ch": 7,
+      "title": "The Geometry of Law",
+      "words": 2830
+    },
+    {
+      "ch": 8,
+      "title": "Kleon's Hammer",
+      "words": 2830
+    },
+    {
+      "ch": 9,
+      "title": "The Taste of Thin Rain",
+      "words": 2830
+    },
+    {
+      "ch": 10,
+      "title": "Echoes from Teos",
+      "words": 2830
+    },
+    {
+      "ch": 11,
+      "title": "The Altar Under Open Sky",
+      "words": 2830
+    },
+    {
+      "ch": 12,
+      "title": "Nikandros's Ledger",
+      "words": 2830
+    },
+    {
+      "ch": 13,
+      "title": "Fracture Lines",
+      "words": 2830
+    },
+    {
+      "ch": 14,
+      "title": "The Lyre in the Kiln",
+      "words": 2830
+    },
+    {
+      "ch": 15,
+      "title": "Harvest of Rust",
+      "words": 2830
+    },
+    {
+      "ch": 16,
+      "title": "The Sea's Answer",
+      "words": 2830
+    },
+    {
+      "ch": 17,
+      "title": "A Different Silence",
+      "words": 2830
+    },
+    {
+      "ch": 18,
+      "title": "Founding Myths",
+      "words": 2830
+    },
+    {
+      "ch": 19,
+      "title": "The Price of a Poem",
+      "words": 2830
+    },
+    {
+      "ch": 20,
+      "title": "The Unwritten Hymn",
+      "words": 2830
+    },
+    {
+      "ch": 21,
+      "title": "Blood and Bronze",
+      "words": 2830
+    },
+    {
+      "ch": 22,
+      "title": "What the Pines Remember",
+      "words": 2830
+    },
+    {
+      "ch": 23,
+      "title": "The New Shore",
+      "words": 2830
+    },
+    {
+      "ch": 24,
+      "title": "Breath, Not Stone",
+      "words": 2833
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a lyric fragment from Terpis's lost homeland, Teos, then rewrite it as he might for Pithekoussai, changing its rhythm and imagery to fit the new landscape.",
+      "Create a dialogue between Lykomedes and a newly arrived colonist where the Founder explains 'the geometry' of the settlement, using only practical metaphors of building and farming.",
+      "Compose the internal monologue of Kleon the smelter as he listens to one of Terpis's early performances, filtering the poetry through the lens of physical labor and suspicion.",
+      "Describe a ritual at the rough stone altar from the perspective of a colonist who has lost faith, focusing on the sensory details (smell of sacrifice, sound of wind) rather than prayer."
+    ],
+    "technical": [
+      "Build a 'Tone Weaver' interactive tool that allows users to input themes (e.g., 'loss', 'stone', 'sea') and generates short, architecturally precise poetic lines in the style of Terpis.",
+      "Create a 'Colonial Ledger' dual-narrative interface where one column displays practical settlement data (ore yield, grain stores) and the other column displays Terpis's evolving poetic fragments, highlighting the tension between the two records."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Sappho of Lesbos (for lyric intimacy and fragmented memory)",
+      "Thucydides (for the brutal pragmatics of power and colonial foundation)",
+      "Simone Weil (for the gravity of displacement and the spirituality of force)",
+      "Seamus Heaney (for the archaeology of language and the poetry of bogland/rough earth)"
+    ]
+  },
+  "cover_prompt": "A solitary poet, his back to the viewer, stands before a vast, half-constructed colonial outpost of raw timber and geometric stone foundations, etching words not onto paper but into the wet clay of a brick with a stylus, the core action of forging a new language from the raw materials of displacement. The scene is a stark, windswept peninsula under a bruised twilight sky, where classical Greek column fragments lie tumbled among surveyor's tools and ledger books, the architecture of memory clashing with the geometry of the new world. In the atmospheric style of Anselm Kiefer's textured, monumental works and the melancholic light of Vilhelm Hammershøi, rendered in thick, material impasto and somber photography. Book cover framing, a centered but low-angle composition looking up at the poet and the skeletal structures against the immense sky, creating a sense of monumental struggle and isolation. Chiaroscuro lighting with long, cold shadows, a color palette of desaturated umbers, leaden grays, and faded ochre, pierced by a single streak of tarnished gold in the cloudbreak. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
